@@ -287,3 +287,7 @@ The tree will automatically limit expansion when approaching memory bounds:
 # Inspect first node (56 bytes per node)
 ./leopard tree.qbot 2>/dev/null | head -c 56 | xxd
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE), which also records provenance and the date development stopped (2026-05-09, commit `bb927f6`).
